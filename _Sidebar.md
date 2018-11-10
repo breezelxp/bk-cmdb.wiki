@@ -1,4 +1,5 @@
-## 参与社区
+## 社区
+* 参与社区
 * [Bug提单](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [寻求帮助](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [提需求](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)

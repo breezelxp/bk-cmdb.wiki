@@ -10,5 +10,5 @@
 * [规划](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/feature-plan.md)
 ## 版本
 * [说明](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/version-guidline.md)
-## [蓝鲸社区版](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/community-link.md)
+## [蓝鲸社区版](https://bk.tencent.com)
 ## [FAQ](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/faq.md)

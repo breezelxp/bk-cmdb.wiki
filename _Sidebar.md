@@ -4,7 +4,7 @@
 * [提需求](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/feature.md)
 * [贡献代码](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/contribute.md)
 ## 开发规范
-* [Golang](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Golang](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/blueking-golang-code-conduct.pdf)
 
 ## 需求规划
 * [规划](https://github.com/breezelxp/bk-cmdb/blob/association/docs/wiki/feature-plan.md)
